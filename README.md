@@ -1,26 +1,28 @@
 <div align="center">
 
-# أهلاً، أنا رغد بندر 👋
+# Hi, I'm Raghad Bandar 👋 · أهلاً، أنا رغد بندر
 
-**مطوّرة ويب** · طالبة تقنية البرمجة والتطوير · جدة 🇸🇦
+**Web Developer** · Programming & Development Technology student · Jeddah 🇸🇦
+**مطوّرة ويب** · طالبة تقنية البرمجة والتطوير · جدة
 
-أحب أبني منتجات تحل مشاكل حقيقية، من الفكرة إلى قاعدة البيانات إلى الواجهة
+I love building products that solve real problems, from the idea to the database to the interface.
+أحب أبني منتجات تحل مشاكل حقيقية، من الفكرة إلى قاعدة البيانات إلى الواجهة.
 
 </div>
 
 ---
 
-### 🚀 مشاريعي
+### 🚀 Projects · مشاريعي
 
-| المشروع | الوصف | التقنيات |
+| Project · المشروع | Description · الوصف | Tech · التقنيات |
 |---|---|---|
-| **[وِصال · WISAL](https://github.com/gpc1rr/WISAL_Project)** | مشروع تخرج: منصة (موقع + تطبيق) تربط زوار المسجد الحرام بمقدمي خدمات مساندة. فيها حجز ومحادثة وتقييمات وإشعارات · [🌐 الموقع](https://wisal-project-weld.vercel.app) · [📱 التطبيق](https://wesal-app.alwaysdata.net/app/) | React · TypeScript · PHP · MariaDB · Flutter |
-| **سند · SANAD AI** 🔒 | فكرة ناشئة: سوق مواهب داخلي للشركات، يطابق الموظف العالق بزميل يقدر يساعده، بمساعدة الذكاء الاصطناعي ونظام نقاط ومكافآت | Next.js · Supabase · PostgreSQL · Gemini |
-| **[TaskFlow Pro](https://github.com/gpc1rr/task-folw)** | مدير مهام بحسابات مستخدمين، ووضع ليلي، وعربي/إنجليزي | PHP · MySQL · JavaScript |
-| **[Monthly Me](https://github.com/gpc1rr/monthly-me)** | تطبيق رسائل شهرية لنفسك: تكتب كل شهر عن حالتك ودراستك وأحلى لحظاتك · [🌐 جرّبه](https://gpc1rr.github.io/monthly-me/) | HTML · CSS · JavaScript |
-| **[سيرتي الذاتية](https://github.com/gpc1rr/RAGHAD-CV)** | سيرة ذاتية تفاعلية بالعربي والإنجليزي مع معرض شهادات · [🌐 عرض](https://gpc1rr.github.io/RAGHAD-CV/) | HTML · CSS · JavaScript |
+| **[WISAL · وِصال](https://github.com/gpc1rr/WISAL_Project)** | Graduation project: website + mobile app connecting visitors of the Grand Mosque in Makkah with support-service providers (booking, chat, ratings, notifications).<br>مشروع تخرج: موقع وتطبيق يربطان زوار المسجد الحرام بمقدمي خدمات مساندة.<br>[🌐 Website · الموقع](https://wisal-project-weld.vercel.app) · [📱 App · التطبيق](https://wesal-app.alwaysdata.net/app/) | React · TypeScript · PHP · MariaDB · Flutter |
+| **[SANAD AI · سند](https://github.com/gpc1rr/sanad)** | Startup idea: an AI-powered internal talent marketplace that matches stuck employees with colleagues who can help, with points and rewards.<br>فكرة ناشئة: سوق مواهب داخلي يطابق الموظف العالق بزميل يقدر يساعده، بالذكاء الاصطناعي ونظام نقاط ومكافآت. | Next.js · Supabase · PostgreSQL · Gemini |
+| **[TaskFlow Pro](https://github.com/gpc1rr/task-folw)** | Task manager with user accounts, dark mode and Arabic/English UI.<br>مدير مهام بحسابات مستخدمين ووضع ليلي وواجهة بلغتين. | PHP · MySQL · JavaScript |
+| **[Monthly Me](https://github.com/gpc1rr/monthly-me)** | Write a monthly letter to yourself about your mood, studies and best moments.<br>رسالة شهرية لنفسك عن حالتك ودراستك وأحلى لحظاتك.<br>[🌐 Try it · جرّبه](https://gpc1rr.github.io/monthly-me/) | HTML · CSS · JavaScript |
+| **[Interactive CV · سيرتي الذاتية](https://github.com/gpc1rr/RAGHAD-CV)** | Bilingual interactive CV with a certificates gallery.<br>سيرة ذاتية تفاعلية بلغتين مع معرض شهادات.<br>[🌐 View · عرض](https://gpc1rr.github.io/RAGHAD-CV/) | HTML · CSS · JavaScript |
 
-### 🛠️ المهارات والأدوات
+### 🛠️ Skills & Tools · المهارات والأدوات
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
@@ -35,16 +37,20 @@
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white)
 
-### 🎓 الدورات والشهادات
+### 🎓 Courses & Certificates · الدورات والشهادات
 
-- مبادئ الذكاء الاصطناعي: **SDAIA**
-- مفاهيم وتطبيقات متقدمة في الذكاء الاصطناعي: **SDAIA**
-- استخدام التقنيات الحديثة في تطوير وإدارة الأعمال: **معهد أرياد للتدريب**
+- Artificial Intelligence Principles · مبادئ الذكاء الاصطناعي: **SDAIA**
+- Advanced AI Concepts and Applications · مفاهيم وتطبيقات متقدمة في الذكاء الاصطناعي: **SDAIA**
+- Modern Technologies for Business Development and Management · استخدام التقنيات الحديثة في تطوير وإدارة الأعمال: **Ariad Training Institute · معهد أرياد**
 
-### 📫 تواصل معي
+### 🌍 Languages · اللغات
+
+Arabic (native) · العربية (اللغة الأم) — English (intermediate) · الإنجليزية (متوسط)
+
+### 📫 Contact · تواصل معي
 
 [![Email](https://img.shields.io/badge/Email-R.bandar4k@gmail.com-D14836?logo=gmail&logoColor=white)](mailto:R.bandar4k@gmail.com)
-[![CV](https://img.shields.io/badge/CV-عرض_السيرة-0A66C2)](https://gpc1rr.github.io/RAGHAD-CV/)
+[![CV](https://img.shields.io/badge/CV-View_·_عرض-0A66C2)](https://gpc1rr.github.io/RAGHAD-CV/)
 
 <div align="center">
 
